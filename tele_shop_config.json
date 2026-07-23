@@ -1,0 +1,16 @@
+{
+  "admin_id": 7305897951,
+  "bot_token": "8683941643:AAGh9lfTUIvKovj01kKlhKN8veJEnvj-8q8",
+  "start_video_path": "",
+  "vietqr_bank_name": "Vietcombank",
+  "vietqr_bank_id": "vietcombank",
+  "vietqr_stk": "1066207939",
+  "vietqr_ctk": "NGUYEN DUC DUNG",
+  "vietqr_template": "compact2",
+  "bank_v3_name": "Vietcombank",
+  "bank_v3_password": "",
+  "bank_v3_stk": "",
+  "bank_v3_token": "",
+  "poll_interval": 15,
+  "auto_bank_api_text": ""
+}
