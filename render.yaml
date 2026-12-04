@@ -7,6 +7,6 @@ services:
     startCommand: python ban.py
     envVars:
       - key: BOT_TOKEN
-        value: "8683941643:AAGh9lfTUIvKovj01kKlhKN8veJEnvj-8q8"
+        value: "8842125203:AAGG_3WMVygKmKiUWuxXUoz1q2QmZpNUiak"
       - key: ADMIN_ID
-        value: "7305897951"
+        value: "5969756405"
