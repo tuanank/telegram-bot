@@ -55,15 +55,15 @@ ADMIN_MODE = set()
 
 @dataclass
 class BotConfig:
-    admin_id: int = 7305897951
-    bot_token: str = "8683941643:AAGh9lfTUIvKovj01kKlhKN8veJEnvj-8q8"
+    admin_id: int = 5969756405
+    bot_token: str = "8842125203:AAGG_3WMVygKmKiUWuxXUoz1q2QmZpNUiak"
     start_video_path: str = ""
-    vietqr_bank_name: str = "Vietcombank"
-    vietqr_bank_id: str = "vietcombank"
-    vietqr_stk: str = "1066207939"
-    vietqr_ctk: str = "NGUYEN DUC DUNG"
+    vietqr_bank_name: str = "MBBANK"
+    vietqr_bank_id: str = "mbbank"
+    vietqr_stk: str = "0355913162"
+    vietqr_ctk: str = "HA TUAN ANH"
     vietqr_template: str = DEFAULT_VIETQR_TEMPLATE
-    bank_v3_name: str = "Vietcombank"
+    bank_v3_name: str = "MBBANK"
     bank_v3_password: str = ""
     bank_v3_stk: str = ""
     bank_v3_token: str = ""
